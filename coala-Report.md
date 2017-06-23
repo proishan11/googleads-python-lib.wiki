@@ -1,6 +1,6 @@
 # Initial findings
 
-``https://travis-ci.org/proishan11/googleads-python-lib``
+``https://travis-ci.org/proishan11/googleads-python-lib``   
 ``https://clbin.com/sfj5Z``
 
 Status: Red
